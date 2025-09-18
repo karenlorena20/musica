@@ -1,0 +1,192 @@
+/* Fondo general */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+  color: #333;
+}
+
+/* Contenedor principal */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  position: relative;
+}
+
+/*  Caja rosa pastel arriba izquierda */
+.playlist-box {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  width: 25%;
+  min-width: 250px;
+  background: #f8c8dc; /* rosa pastel */
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Título de la lista */
+.playlist-box h2 {
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+/* Input archivos */
+.upload-section {
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+/* Lista de canciones */
+.song-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.song-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  margin: 5px 0;
+  padding: 6px 8px;
+  border-radius: 6px;
+  border: 1px solid #eee;
+  font-size: 14px;
+}
+
+.song-item span {
+  flex: 1;
+  margin-right: 10px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.song-actions button {
+  margin-left: 5px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/*  Reproductor centrado */
+.music-player {
+  margin-top: 300px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  text-align: center;
+  width: 400px;
+}
+
+.music-player h2 {
+  margin-bottom: 12px;
+}
+
+.controls button {
+  margin: 0 5px;
+  font-size: 18px;
+  cursor: pointer;
+  background: none;
+  border: none;
+}
+
+.controls button.active {
+  color: #d63384;
+}
+
+/* Barra de progreso */
+.progress {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.progress input {
+  flex: 1;
+  cursor: pointer;
+}
+
+/* Control de volumen */
+.volume {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.volume input {
+  margin: 0 10px;
+  cursor: pointer;
+}
+
+/* Mensajes informativos y de error */
+.info-msg {
+  font-size: 13px;
+  color: #555;
+  margin: 5px 0;
+}
+
+.error-msg {
+  font-size: 13px;
+  color: red;
+  margin: 5px 0;
+}
+
+/* Ocultamos el input real */
+input[type="file"] {
+  display: none;
+}
+
+/* Estilo del botón falso */
+.custom-upload {
+  background: #e0dee2;
+  color: rgb(7, 7, 7);
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  display: inline-block;
+}
+
+/*  Acciones de la biblioteca (ABAJO ahora) */
+.playlist-actions {
+  display: flex;
+  justify-content: center;
+  margin-top: 12px;
+  gap: 8px;
+}
+
+.playlist-actions button {
+  cursor: pointer;
+  border: none;
+  background: #fff;
+  padding: 6px 10px;
+  border-radius: 6px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+  transition: all 0.2s ease;
+}
+
+.playlist-actions button:hover {
+  background: #f1f1f1;
+}
+
+/* Botón activo (incluye aleatorio rosita) */
+.playlist-actions button.active {
+  background: #d63384;
+  color: #fff;
+}
+
+/*  Canción actual en el reproductor */
+.current-song {
+  font-size: 14px;
+  font-weight: bold;
+  color: #030303;
+  margin-bottom: 10px;
+}
